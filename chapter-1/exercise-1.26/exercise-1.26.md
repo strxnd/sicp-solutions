@@ -1,0 +1,1 @@
+Using the `square` procedure allows for only one recursive call back to `expmod`, when using raw `*`, you perform two recursive calls. Due to that, everytime the exponent is halved, the recursion tree's branches double.

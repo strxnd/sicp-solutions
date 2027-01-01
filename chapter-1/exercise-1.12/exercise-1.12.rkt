@@ -1,0 +1,6 @@
+#lang sicp
+
+(define (pascal-triangle i j)
+  (if (or (= j 1) (= j i))
+      1
+      (+ (pascal-triangle (- i 1) j) (pascal-triangle (- i 1) (- j 1)))))

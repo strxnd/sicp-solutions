@@ -1,0 +1,1 @@
+Applicative order evaluation would get stuck in a loop trying to expand (p) which is defined as itself. It would recursively expand (p) into (p) infinitely. Normal order would return 0 since it doesn't use that expanding.
