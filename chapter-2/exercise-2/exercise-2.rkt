@@ -9,14 +9,6 @@
 (define (y-point p)
   (cdr p))
 
-(define (print-point p)
-  (newline)
-  (display "(")
-  (display (x-point p))
-  (display ",")
-  (display (y-point p))
-  (display ")"))
-
 (define (make-segment start end)
   (cons start end))
 
